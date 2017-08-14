@@ -7,7 +7,7 @@ Intro text and paragraph
 <table>
     <tr valign="top">
         <td width="50%">Authorship Feedback<br><br>
-<a href="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"><img width="400" src="http://d3js.org/ex/box.png">``</a></td>
+<img src="hack_gifs/authorship.gif"><img width="400" src="http://d3js.org/ex/box.png">``</a></td>
         <td width="50%">Comment Slider<br><br><a href="http://bl.ocks.org/mbostock/4063269"><img width="400" src="http://d3js.org/ex/bubble.png"></a></td>
   </tr>
     <tr valign="top">
