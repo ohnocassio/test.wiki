@@ -11,7 +11,6 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 <h3>Authorship Feedback</h3>
 <p>Demo of using Perspective scores to allow readers to sort through comments.</p>
 </td>
-
 <td width="50%">
 <a href="">
 <img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/slider.png"></a>
@@ -19,5 +18,22 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 <p>Demo of using Perspective scores to allow readers to sort through comments.</p>
 </td>
 </tr>
+
+    <tr valign="top">
+
+<td width="50%">
+<a href="">
+<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
+<h3>Authorship Feedback</h3>
+<p>Demo of using Perspective scores to allow readers to sort through comments.</p>
+</td>
+<td width="50%">
+<a href="">
+<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/slider.png"></a>
+<h3>Authorship Feedback</h3>
+<p>Demo of using Perspective scores to allow readers to sort through comments.</p>
+</td>
+</tr>
+
 
 </table>
