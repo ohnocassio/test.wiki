@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Gallery**
+``> [Wiki](Home) ▸ **Gallery**
 
 Intro text and paragraph 
 
@@ -8,7 +8,7 @@ Intro text and paragraph
     <tr valign="top">
         <td width="50%">
 <a href="https://github.com/ohnocassio/test/wiki/Hacks-Gallery"><img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif" border="1" bordercolor="#000000"></a><br>
-# Authorship Feedback  
+<h1>Authorship Feedback</h1>
 Demo of using Perspective scores to allow readers to sort through comments.</td>
         <td width="50%">Comment Slider<br><br><a href="http://bl.ocks.org/mbostock/4063269"><img width="400" src="http://d3js.org/ex/bubble.png"></a></td>
   </tr>
