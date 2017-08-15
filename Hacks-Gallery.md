@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Gallery**
+> [Wiki](Home) ▸ **Hacks Gallery**
 
 Welcome to the Perspective Hacks gallery where we feature inspiring ways to make conversations online better. Check out some cool things people have built and please add your own with links to a demo and code to build upon.
 <table>
