@@ -10,6 +10,5 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
   </tr>
     <tr valign="top">
         <td width="50%">Filter<br><br><a href="http://bl.ocks.org/mbostock/4061961"><img width="400" 
-    </tr>
-    <tr valign="top">
-<table>
+
+</table>
