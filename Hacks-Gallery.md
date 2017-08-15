@@ -4,11 +4,9 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 
 <table>
     <tr align="top">
-        <td width="50%"><a href="http://bl.ocks.org/mbostock/4061502"><img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a></td></tr>
-
-        <td width="50%">Comment Slider<br><br><a href="http://bl.ocks.org/mbostock/4063269"><img width="400" src="http://d3js.org/ex/bubble.png"></a></td>
-  </tr>
-    <tr valign="top">
-        <td width="50%">Filter<br><br><a href="http://bl.ocks.org/mbostock/4061961"><img width="400" 
+        <td width="50%">
+        	<a href="_target"><img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
+        </td>
+     </tr>
 
 </table>
