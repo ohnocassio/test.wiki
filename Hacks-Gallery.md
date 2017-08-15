@@ -18,8 +18,6 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 <h3>Authorship Feedback</h3>
 <p>Demo of using Perspective scores to allow readers to sort through comments.</p>
 </td>
-
-
-     </tr>
+</tr>
 
 </table>
