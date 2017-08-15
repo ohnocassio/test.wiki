@@ -8,5 +8,10 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
         	<a href="_target"><img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
         </td>
      </tr>
+    <tr align="top">
+        <td width="50%">
+        	<a href="_target"><img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
+        </td>
+     </tr>
 
 </table>
