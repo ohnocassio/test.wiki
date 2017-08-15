@@ -8,7 +8,7 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 <img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
 <h3>Authorship Feedback</h3>
 <p>Demo of using Perspective scores to allow readers to sort through comments.</p>
-_by Lucas Dixon_
+<p>by Lucas Dixon</p>
 </td>
 <td width="50%">
 <a href="">
