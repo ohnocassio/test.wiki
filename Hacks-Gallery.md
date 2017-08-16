@@ -7,7 +7,7 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 <a href="">
 <img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/comment%20filter_500.png"></a>
 <h3>Comment Filter</h3>
-<a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a>
+<p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a></p>
 <p>Empower readers to choose their desired toxicity level for comments on different news sites with a Chrome extension.</p>
 <h4>by Lucas Dixon</h4>
 </td>
