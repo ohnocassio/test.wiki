@@ -5,30 +5,41 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
     <tr valign="top">
 <td width="50%" padding="24">
 <a href="">
-<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
-<h3>Authorship Feedback</h3>
-<p>Demo of using Perspective scores to allow readers to sort through comments.</p>
+<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/comment%20filter_500.png"></a>
+<h3>Comment Filter</h3>
+<p>Empower readers to choose their desired toxicity level for comments on different news sites with a Chrome extension.</p>
 <h4>by Lucas Dixon</h4>
 </td>
 <td width="50%">
 <a href="">
-<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/slider.png"></a>
-<h3>Authorship Feedback</h3>
-<p>Demo of using Perspective scores to allow readers to sort through comments.</p>
+<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/hottopic_500.png"></a>
+<h3>Hot Topics</h3>
+<p>Hot Topics allows publishers to analyze their comment data history to assist their moderation efforts.</p>
 <h4>by Lucas Dixon</h4>
 </td>
 </tr>
+
+    <tr valign="top">
+<td width="50%">
+<a href="">
+<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/toxicity_timeline_500.png"></a>
+<h3>Toxicity Timeline</h3>
+<p>Find out when harassment peaks or if articles become increasingly toxic over time.</p>
+<h4>by Lucas Dixon</h4>
+</td>
+<td width="50%">
+<a href="">
+<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
+<h3>Authorship Feedback</h3>
+<p>Get realtime feedback with a toxicity score as you type.</p>
+<h4>by Lucas Dixon</h4>
+</td>
+</tr>
+
     <tr valign="top">
 <td width="50%">
 <a href="">
 <img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
-<h3>Authorship Feedback</h3>
-<p>Demo of using Perspective scores to allow readers to sort through comments.</p>
-<h4>by Lucas Dixon</h4>
-</td>
-<td width="50%">
-<a href="">
-<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/slider.png"></a>
 <h3>Authorship Feedback</h3>
 <p>Demo of using Perspective scores to allow readers to sort through comments.</p>
 <h4>by Lucas Dixon</h4>
