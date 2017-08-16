@@ -28,9 +28,9 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 </td>
 <td width="50%">
 <a href="">
-<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
-<h3>Authorship Feedback</h3>
-<p>Get realtime feedback with a toxicity score as you type.</p>
+<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/slider_500.png"></a>
+<h3>Comment Slider</h3>
+<p>Filter comment stream based on the toxicity score of each comment.</p>
 <h4>by Lucas Dixon</h4>
 </td>
 </tr>
