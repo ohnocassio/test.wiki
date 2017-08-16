@@ -7,16 +7,15 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 <a href="">
 <img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/comment%20filter_500.png"></a>
 <h3>Comment Filter</h3>
-<p style="font-size:12px"<a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a></p>
 <p>Empower readers to choose their desired toxicity level for comments on different news sites with a Chrome extension.</p>
-<h4>by Lucas Dixon</h4>
+<p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a>&nbsp;&nbsp;—by&nbsp;<a href="https://github.com">iislucas</a></p>
 </td>
 <td width="50%">
 <a href="">
 <img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/hottopic_500.png"></a>
 <h3>Hot Topics</h3>
 <p>Hot Topics allows publishers to analyze their comment data history to assist their moderation efforts.</p>
-<h4>by Lucas Dixon</h4>
+<p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a>&nbsp;&nbsp;—by&nbsp;<a href="https://github.com">iislucas</a></p>
 </td>
 </tr>
     <tr valign="top">
@@ -25,14 +24,14 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 <img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/toxicity_timeline_500.png"></a>
 <h3>Toxicity Timeline</h3>
 <p>Find out when harassment peaks or if articles become increasingly toxic over time.</p>
-<h4>by Lucas Dixon</h4>
+<p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a>&nbsp;&nbsp;—by&nbsp;<a href="https://github.com">iislucas</a></p>
 </td>
 <td width="50%">
 <a href="">
 <img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/slider_500.png"></a>
 <h3>Comment Slider</h3>
 <p>Filter comment stream based on the toxicity score of each comment.</p>
-<h4>by Lucas Dixon</h4>
+<p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a>&nbsp;&nbsp;—by&nbsp;<a href="https://github.com">iislucas</a></p>
 </td>
 </tr>
     <tr valign="top">
@@ -41,7 +40,7 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 <img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
 <h3>Authorship Feedback</h3>
 <p>Demo of using Perspective scores to allow readers to sort through comments.</p>
-<h4>by Lucas Dixon</h4>
+<p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a>&nbsp;&nbsp;—by&nbsp;<a href="https://github.com">iislucas</a></p>
 </td>
 </tr>
 </table>
