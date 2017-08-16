@@ -18,7 +18,6 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 <h4>by Lucas Dixon</h4>
 </td>
 </tr>
-
     <tr valign="top">
 <td width="50%">
 <a href="">
@@ -35,7 +34,6 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 <h4>by Lucas Dixon</h4>
 </td>
 </tr>
-
     <tr valign="top">
 <td width="50%">
 <a href="">
@@ -45,6 +43,4 @@ Welcome to the Perspective Hacks gallery where we feature inspiring ways to make
 <h4>by Lucas Dixon</h4>
 </td>
 </tr>
-
-
 </table>
