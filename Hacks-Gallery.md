@@ -53,4 +53,13 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a>&nbsp;&nbsp;—by&nbsp;<a href="https://github.com">iislucas</a></p>
 </td>
 </tr>
+   <tr valign="top">
+<td width="50%">
+<a href="">
+<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
+<h3>Authorship Feedback</h3>
+<p>Demo of using Perspective scores to allow readers to sort through comments.</p>
+<p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a>&nbsp;&nbsp;—by&nbsp;<a href="https://github.com">iislucas</a></p>
+</td>
+</tr>
 </table>
