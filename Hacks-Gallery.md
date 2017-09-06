@@ -18,7 +18,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <img width="100%" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/hottopic_500.png"></a>
 <h3>Hot Topics</h3>
 <p>Chrome extension example of using historical comment data to help identifying topics that may be heated and need extra community involvement to maintain a civil debate</p>
-<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">Code</a>&nbsp;&nbsp;—by raisaveuc, gurmukhp, bradleyg
+<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/hot_topics/README.md">Code</a>&nbsp;&nbsp; —by raisaveuc, gurmukhp, bradleyg
 </td>
 </tr>
     <tr valign="top">
@@ -27,14 +27,13 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <img width="100%" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/toxicity_timeline_500.png"></a>
 <h3>Toxicity Timeline</h3>
 <p>Example of using Perspective in a chrome extension to plot toxicity over time.</p>
-<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/toxicity_timeline/README.md">Code</a>—by raisaveuc, gurmukhp, bradleyg</p>
+<p><a href="https://github.com/conversationai/perspective-hacks/blob/master/toxicity_timeline/README.md">Code</a> —by raisaveuc, gurmukhp, bradleyg</p>
 </td>
 <td width="50%">
 <a href="">
 <img width="100%" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/slider_500.png"></a>
 <h3>Comment Slider</h3>
-<p>Example of filtering a comment stream based on the toxicity score of each comment.</p>
-<p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a></p>
+<p>Example of sorting a comment stream based on the toxicity score of each comment.</p><a href="https://www.perspectiveapi.com/">Demo</a></p>
 </td>
 </tr>
     <tr valign="top">
@@ -42,15 +41,15 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <a href="">
 <img width="100%" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/checker.png"></a>
 <h3>Authorship Feedback</h3>
-<p>Demo of using Perspective scores to allow readers to sort through comments.</p>
-<p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a></p>
+<p>Example of providing real time feedback based on scores as someone types.</p>
+<a href="https://www.perspectiveapi.com/">Demo</a></p>
 </td>
 <td width="50%">
 <a href="">
 <img width="100%" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/behave.png"></a>
 <h3>Behave!</h3>
 <p>Chrome extension that replaces toxic comments with fun emojis. Works on YouTube, Reddit, and many comment forums across the internet</p>
-<p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a>&nbsp;&nbsp;—by&nbsp;<a href="https://github.com">iislucas</a></p>
+<p><a href="https://github.com/ArghTeam/behave-for-chrome">Code</a>  —by Argh Team</a></p>
 </td>
 </tr>
 <tr valign="top">
