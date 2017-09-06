@@ -10,7 +10,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 <a href="">
 <img width="100%" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/comment%20filter_500.png"></a>
 <h3>Comment Filter</h3>
-<p>Example of how to empower readers to choose what level of toxicity they want to read on different news sites using a Chrome extension.</p>
+<p>Example of how to let readers to choose what level of toxicity they want to read on different news sites using a Chrome extension.</p>
 <p><a href="https://github.com/conversationai/perspective-hacks/blob/master/comment_filter/README.md">Code</a>&nbsp;&nbsp;—by raisaveuc, gurmukhp, bradleyg
 </td>
 <td width="50%">
