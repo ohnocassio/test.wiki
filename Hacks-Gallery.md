@@ -47,7 +47,7 @@ Have an open source project that uses perspective? [Let us know!](https://goo.gl
 </td>
 <td width="50%">
 <a href="">
-<img width="400" src="https://github.com/ohnocassio/test/blob/master/hack_gifs/authorship.gif"></a>
+<img width="400" src="/hack_gifs/authorship.gif"></a>
 <h3>Behave!</h3>
 <p>Chrome extension that replaces toxic comments with fun emojis. Works on YouTube, Reddit, and many comment forums across the internet</p>
 <p><a href="https://github.com">Code</a>&nbsp;&nbsp;<a href="https://github.com">Demo</a>&nbsp;&nbsp;—by&nbsp;<a href="https://github.com">iislucas</a></p>
